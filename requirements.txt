@@ -1,0 +1,7 @@
+streamlit
+google-cloud-documentai
+google-cloud-aiplatform
+google-generativeai
+reportlab
+requests
+python-dotenv
